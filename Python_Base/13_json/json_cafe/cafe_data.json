@@ -1,0 +1,38 @@
+{
+    "emp_details": [
+        {
+            "id": 2,
+            "name": "manty",
+            "price": 100
+        },
+        {
+            "id": 3,
+            "name": "suop",
+            "price": 160
+        },
+        {
+            "name": "edcwedc3e",
+            "price": 123
+        },
+        {
+            "name": "ecdec", 
+            "price": 123
+        },
+        {
+            "name": "wde3r",
+            "price": 123
+        },
+        {
+            "name": "hojiakbar",
+            "price": 3434
+        },
+        {
+            "name": "bifshteks",
+            "price": 190
+        },
+        {
+            "name": "sushi_with",
+            "price": 300
+        }
+    ]
+}

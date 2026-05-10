@@ -1,0 +1,15 @@
+[
+    {"name": "Macbook Pro 2015", "price": 35000},
+    {"name": "Macbook Pro 2016", "price": 40000},
+    {"name": "Macbook Pro 2017", "price": 45000},
+    {"name": "Macbook Pro 2018", "price": 55000},
+    {"name": "Macbook Pro 2019", "price": 75000},
+    {"name": "Macbook Pro 2020", "price": 9500},
+    {"name": "Macbook Pro 2021", "price": 10500},
+    {"name": "Macbook Pro 2022", "price": 11500},
+    {"name": "Macbook Pro 2023", "price": 12500},
+    {"name": "iPhone X", "price": 12500},
+    {"name": "iPhone XS", "price": 15000},
+    {"name": "iPhone XS Max", "price": 18500},
+    {"name": "iPhone XS Max", "price": 18500}
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "title": "Сколько континентов в мире?",
+        "variants": [
+            {"answer": 4, "is_true": true},
+            {"answer": 5, "is_true": false},
+            {"answer": 7, "is_true": false},
+            {"answer": 6, "is_true": true}
+        ]
+    },
+    {
+        "title": "Сколько континентов в мире?",
+        "variants": [
+            {"answer": 4, "is_true": true},
+            {"answer": 5, "is_true": false},
+            {"answer": 7, "is_true": false},
+            {"answer": 6, "is_true": true}
+        ]
+    },
+    {
+        "title": "Сколько континентов в мире?",
+        "variants": [
+            {"answer": 4, "is_true": true},
+            {"answer": 5, "is_true": false},
+            {"answer": 7, "is_true": false},
+            {"answer": 6, "is_true": true}
+        ]
+    }
+]
+
